@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+    <title>Tracalorie</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+
+    <div class="navbar">
+      <h1>🍴 Tracalorie</h1>
+
+      <div>
+        <button class="btn" id="set-limit-btn">Set Daily Limit</button>
+        <button class="btn" id="reset-btn">Reset Day</button>
+      </div>
+    </div>
+
+    <div class="container">
+      <!-- Top Cards -->
+
+      <div class="top-cards">
+        <div class="card limit">
+          <h2 id="daily-limit">2000</h2>
+          <p>Daily Calorie Limit</p>
+        </div>
+
+        <div class="card gain" id="gain-card">
+          <h2 id="gain-loss">0</h2>
+          <p>Gain/Loss</p>
+        </div>
+      </div>
+
+      <!-- Stats -->
+
+      <div class="stats">
+        <div class="stat-box">
+          <h3 id="calories-consumed">0</h3>
+          <p>Calories Consumed</p>
+        </div>
+
+        <div class="stat-box">
+          <h3 id="calories-burned">0</h3>
+          <p>Calories Burned</p>
+        </div>
+
+        <div class="stat-box">
+          <h3 id="calories-remaining">2000</h3>
+          <p>Calories Remaining</p>
+        </div>
+      </div>
+
+      <!-- Progress -->
+
+      <div class="progress">
+        <div id="progress-bar"></div>
+      </div>
+
+      <!-- Filters -->
+
+      <div class="filters">
+        <input type="text" id="filter-meals" placeholder="Filter Meals..." />
+        <input
+          type="text"
+          id="filter-workouts"
+          placeholder="Filter Workouts..."
+        />
+      </div>
+
+      <!-- Main Section -->
+
+      <div class="main">
+        <!-- Meals -->
+
+        <div class="meals">
+          <div class="section-title">
+            <h2>Meals / Food Items</h2>
+            <button id="add-meal-btn">+ Add Meal</button>
+          </div>
+
+          <!-- Meal Form -->
+          <div id="meal-form">
+            <input
+              type="text"
+              id="meal-name"
+              placeholder="Enter Meal or Item"
+            />
+            <input
+              type="number"
+              id="meal-calories"
+              placeholder="Enter Calories"
+            />
+            <button id="add-meal-item">+ Add Meal Item</button>
+          </div>
+
+          <!-- Meal List -->
+          <div id="meal-list">
+            <!-- <div class="item">
+              <p>Breakfast</p>
+              <div>
+                <span class="calorie">350</span>
+                <button class="delete">x</button>
+              </div>
+          </div> -->
+
+            <!-- <div class="item">
+            <p>Lunch</p>
+              <div>
+                <span class="calorie">620</span>
+                <button class="delete">x</button>
+              </div>
+            </div> -->
+          </div>
+        </div>
+
+        <!-- Workouts -->
+
+        <div class="workouts">
+          <div class="section-title">
+            <h2 class="workout-title">Workouts</h2>
+            <button class="workout-btn" id="add-workout-btn">
+              + Add Workout
+            </button>
+          </div>
+
+          <!-- Workout Form -->
+          <div id="workout-form">
+            <input type="text" id="workout-name" placeholder="Enter Workout" />
+            <input
+              type="number"
+              id="workout-calories"
+              placeholder="Calories Burned"
+            />
+            <button id="add-workout-item">Add Workout</button>
+          </div>
+
+          <!-- Workout List -->
+          <div id="workout-list">
+            <!-- <div class="item">
+       <p>Treadmill 1 Hour</p>
+      <div>
+        <span class="calorie workout">400</span>
+        <button class="delete">x</button>
+      </div> 
+    </div>
+
+    <div class="item">
+       <p>Bike 90 Minutes</p>
+      <div>
+        <span class="calorie workout">500</span>
+        <button class="delete">x</button>
+      </div> -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
